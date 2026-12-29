@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="a" x1="22" y1="95" x2="62" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0099FF"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="b" x1="58" y1="18" x2="98" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="c" x1="36" y1="68" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0099FF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="30" fill="#0B0217"/>
+  <rect x="0.75" y="0.75" width="118.5" height="118.5" rx="29.25" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <g transform="translate(12, 10) scale(0.8)">
+    <path d="M60 15L21 91C19.5 94 21.7 97.5 25 97.5H41L60 58V15Z" fill="url(#a)"/>
+    <path d="M60 15L99 91C100.5 94 98.3 97.5 95 97.5H75.5L54.5 55.5L60 15Z" fill="url(#b)" opacity="0.92"/>
+    <path d="M36 74.5L60 58.5L88 81L79 97.5H36L47.5 74.5H36Z" fill="url(#c)"/>
+    <path d="M60 44L70.5 64.5L60 71L49.5 64.5L60 44Z" fill="#0B0217"/>
+    <circle cx="60" cy="15" r="2.2" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+</svg>
